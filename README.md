@@ -9,4 +9,4 @@ The core idea here is to first come up with a multi-step plan, and then go throu
 ## Multi-Agent Graph
 The graph below illustrates how this works in practice, as seen in the [notebook](plan_execute_multi_agent.ipynb)
 
-![alt text](./static/image-1.png)
+![alt text](./static/graph.png)
